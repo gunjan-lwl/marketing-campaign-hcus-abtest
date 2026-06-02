@@ -19,7 +19,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Index />} />
+          <Route path="/" element={<HcusAbTest />} />
           <Route path="/cambridge" element={<Cambridge />} />
           <Route path="/hcus-abtest" element={<HcusAbTest />} />
           <Route path="/cambridge-abtest" element={<CambridgeAbTest />} />
